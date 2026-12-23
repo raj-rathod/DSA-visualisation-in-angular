@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" fill="none">
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0v36" stroke="#6F89A8" stroke-opacity=".14"/></pattern>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 400 -520 0 700 150)" gradientUnits="userSpaceOnUse"><stop stop-color="#5366D9" stop-opacity=".2"/><stop offset="1" stop-color="#0B0F17" stop-opacity="0"/></radialGradient>
+    <linearGradient id="line" x1="290" x2="750" y1="480" y2="100" gradientUnits="userSpaceOnUse"><stop stop-color="#54D8F2"/><stop offset="1" stop-color="#8D9BFF"/></linearGradient>
+  </defs>
+  <path fill="url(#glow)" d="M0 0h900v620H0z"/><path fill="url(#grid)" d="M0 0h900v620H0z"/>
+  <path d="m310 420 110-120 88 62 156-202" stroke="url(#line)" stroke-opacity=".52" stroke-width="2"/>
+  <circle cx="310" cy="420" r="5" fill="#54D8F2"/><circle cx="420" cy="300" r="5" fill="#54D8F2"/>
+  <circle cx="508" cy="362" r="5" fill="#8D9BFF"/><circle cx="664" cy="160" r="6" fill="#5ED6A0"/>
+  <circle cx="664" cy="160" r="17" stroke="#5ED6A0" stroke-opacity=".18"/>
+</svg>

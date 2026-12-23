@@ -1,3 +1,48 @@
-<app-navbar></app-navbar>
-<router-outlet></router-outlet>
-<app-footer></app-footer>
+<header class="topbar">
+  <a class="brand" routerLink="/" aria-label="A2Z home">
+    <img [ngSrc]="isLight() ? 'assets/brand/logo-mark-light.svg' : 'assets/brand/logo-mark.svg'" width="36" height="36" alt="">
+    <img class="wordmark" [ngSrc]="isLight() ? 'assets/brand/logo-wordmark-light.svg' : 'assets/brand/logo-wordmark.svg'" width="184" height="38" alt="A2Z Visualizer Lab">
+  </a>
+  <nav aria-label="Main navigation">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Overview</a>
+    <a routerLink="/studio" routerLinkActive="active">Visualizer studio</a>
+  </nav>
+  <div class="top-actions">
+    <span class="status"><i></i> Interactive learning</span>
+    <button class="icon-button theme-toggle" (click)="toggleTheme()" [attr.aria-label]="isLight() ? 'Switch to dark mode' : 'Switch to light mode'">
+      <span aria-hidden="true">{{ isLight() ? '☾' : '☼' }}</span>
+    </button>
+  </div>
+</header>
+<main><router-outlet /></main>
+<footer class="site-footer">
+  <section class="creator-card" aria-labelledby="creator-title">
+    <div class="creator-intro">
+      <span class="eyebrow">THE MAKER</span>
+      <h2 id="creator-title">Built by Rajesh Rathod</h2>
+      <p>Developer and DSA enthusiast creating tools that make problem-solving easier to see, understand, and practice.</p>
+      <div class="creator-links">
+        @for (link of profileLinks; track link.name) {
+          <a [href]="link.url" target="_blank" rel="noopener noreferrer">{{ link.name }} <span aria-hidden="true">↗</span></a>
+        }
+      </div>
+    </div>
+    <div class="creator-projects">
+      <span class="eyebrow">MORE PROJECTS</span>
+      @for (project of projects; track project.name) {
+        <a [href]="project.url" target="_blank" rel="noopener noreferrer">{{ project.name }} <span aria-hidden="true">↗</span></a>
+      }
+    </div>
+    <div class="creator-social">
+      <span class="eyebrow">FIND ME ONLINE</span>
+      <div class="social-links">
+        @for (link of socialLinks; track link.name) {
+          <a [href]="link.url" target="_blank" rel="noopener noreferrer" [attr.aria-label]="link.name">
+            <img [ngSrc]="link.image" width="22" height="22" [alt]="link.name">
+          </a>
+        }
+      </div>
+    </div>
+  </section>
+  <div class="footer-bottom"><span>Made for the curious mind.</span><span class="mono">A2Z DSA · VISUALIZER LAB</span></div>
+</footer>

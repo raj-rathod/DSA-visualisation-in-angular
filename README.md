@@ -1,110 +1,45 @@
-![GitHub Repo stars](https://img.shields.io/github/stars/raj-rathod/DSA-visualisation-in-angular?style=social)
-![GitHub forks](https://img.shields.io/github/forks/raj-rathod/DSA-visualisation-in-angular?style=social)
-![GitHub watchers](https://img.shields.io/github/watchers/raj-rathod/DSA-visualisation-in-angular?style=social)
-![GitHub contributors](https://img.shields.io/github/contributors/raj-rathod/DSA-visualisation-in-angular)
-![GitHub issues](https://img.shields.io/github/issues-raw/raj-rathod/DSA-visualisation-in-angular)
+# A2Z DSA Visualizer Lab
 
-<p align='center' >
-<img src="./src/assets/icons/dsa-logo.png"/>
-</p>
+A focused, interactive workspace for learning data structures, algorithms, and reusable coding patterns. Browse the A2Z learning map, run a trace step by step, inspect operation metrics, and try your own inputs.
 
-# Data structure and algorithms visualization [![Tweet](https://img.shields.io/twitter/url/http/shields.io.svg?style=social)](https://twitter.com/intent/tweet?text=Visualization%20is%20the%20better%20way%20to%20understand%20of%20the%20things&url=https://raj-rathod.github.io/DSA-visualisation-in-angular/&via=Rajesh946055&hashtags=dsa,faang,datastructures,Algorithms,developers)
-> DSA Visualization is a project on **data structures and algorithms**. In this project all points of data structures and algorithms like as working approach, properties, operations, applications, advantages and disadvantages are well explained and visualize the operations for better understanding.
+## Stack
 
-```HTML
-Visualization  is the better way to understand of the things
-``` 
+- Angular 22.3 with standalone components, Signals, OnPush change detection, and zoneless change detection
+- [`@raj-rathod/dsa-methods`](https://www.npmjs.com/package/@raj-rathod/dsa-methods) for A2Z runners and visualizer traces
+- A local trace adapter for topics that are not exported by the package yet
 
-## [Dsa visualization live 👈](https://raj-rathod.github.io/DSA-visualisation-in-angular/)
+## Run locally
 
-_If you like this project, please leave me a star._ &#9733;
+Use Node.js `22.22.3+` (or `24.15.0+`) with npm:
 
-## Table of Contents
-```mermaid
-graph TD;
-    DSA-Visualization-->Data-Structure;
-    DSA-Visualization-->Algorithms;
-    Data-Structure-->Linear;
-    Data-Structure-->Non-linear;
-    Linear-->Array;
-    Linear-->Stack;
-    Linear-->Queue;
-    Linear-->Linked-List;
-    Non-linear-->Tree;
-    Non-linear-->Graph;
-    Non-linear-->Trie;
-    Non-linear-->Hash-Table;
-    Algorithms-->Sorting;
-    Algorithms-->Searching;
-    Algorithms-->Divide-And-Conquer;
-    Algorithms-->Recursive;
-    Algorithms-->Dynamic-Programming;
-    Algorithms-->Greedy;
-    Algorithms-->Backtracking;
-    Algorithms-->Hashing; 
+```sh
+npm install
+npm start
 ```
 
-- ### Data Structures
-  - **Linear Data Structures**
-    - [Array](https://github.com/raj-rathod/DSA-visualisation-in-angular/blob/main/src/app/components/NonprimitiveData/linear/arrays/README.md)
-    - [Matrix](https://github.com/raj-rathod/DSA-visualisation-in-angular/blob/main/src/app/components/NonprimitiveData/linear/arrays/README.md)
-    - [Stack](https://github.com/raj-rathod/DSA-visualisation-in-angular/blob/main/src/app/components/NonprimitiveData/linear/stack/README.md)
-    - [Queue](https://github.com/raj-rathod/DSA-visualisation-in-angular/blob/main/src/app/components/NonprimitiveData/linear/queue/README.MD)
-    - [Linked List](https://github.com/raj-rathod/DSA-visualisation-in-angular/blob/main/src/app/components/NonprimitiveData/linear/linked-list/README.md)
-  - **Non-linear Data Structures**
-    - [Tree](https://github.com/raj-rathod/DSA-visualisation-in-angular/blob/main/src/app/components/NonprimitiveData/non-linear/tree/README.md)
-    - [Graph](https://github.com/raj-rathod/DSA-visualisation-in-angular/blob/main/src/app/components/NonprimitiveData/non-linear/graph/README.md)
-    - [Trie](https://github.com/raj-rathod/DSA-visualisation-in-angular/blob/main/src/app/components/NonprimitiveData/non-linear/trie/README.md)
-    - [Hash Table](https://github.com/raj-rathod/DSA-visualisation-in-angular/blob/main/src/app/components/NonprimitiveData/non-linear/hash-table/README.md)
-- ### Algorithms
-  - **Sorting**
-    - [Selection Sort](https://github.com/raj-rathod/DSA-visualisation-in-angular/tree/main/src/app/components/Algorithms/sorting/selection-sort/README.md)
-    - [Insertion Sort](https://github.com/raj-rathod/DSA-visualisation-in-angular/tree/main/src/app/components/Algorithms/sorting/insertion-sort/README.md)
-    - [Merge Sort](https://github.com/raj-rathod/DSA-visualisation-in-angular/tree/main/src/app/components/Algorithms/sorting/merge-sort/README.md)
-    - Quick Sort
-    - Counting Sort
-    - Radix Sort
-    - Bucket Sort
-    - Shell Sort
-    - Heap Sort
-  - **Searching**
-    - Linear Search
-    - Binary Search
-    - Jump Search
-    - Interpolation Search
-    - Exponential Search
-    - Fibonacci Search
-  - **Divide and Conquer**
-    - Merge Sort
-    - Quick Sort
-    - Strassen's Algorithm
-    - Closest Pair of Points
-    - Karatsuba Algorithm
-  - **Recursive**
-  - **Dynamic Programming**
-  - **Greedy**
-  - **Backtracking**
-  - **Hashing**
-  - **Randomized**
+Then open `http://localhost:4200`.
 
-## Contributing
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
-Please read the [Contribute guide](.github/CONTRIBUTING.md)
+## Build
 
+```sh
+npm run build
+```
 
-## Connect with me ~Rajesh Rathore
+The production build is written to `dist/dsa-visualisation/browser`.
 
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/rajesh-rathore-0501/)
-[![Website Badge](https://img.shields.io/badge/Website-3b5998?style=flat-square&logo=google-chrome&logoColor=white)](https://linktr.ee/rajesh_rathore)
-[![Twitter Badge](https://img.shields.io/badge/-Twitter-00acee?style=flat-square&logo=Twitter&logoColor=white)](https://twitter.com/Rajesh946055)
-[![Instagram Badge](https://img.shields.io/badge/-Instagram-e4405f?style=flat-square&logo=Instagram&logoColor=white)](https://www.instagram.com/raj_rathod1313/?hl=en)
+## Studio controls
 
+- **Space**: play or pause the trace
+- **Left / Right arrows**: move one step backward or forward
+- **Home**: reset the trace
+- Use the scrubber and speed menu to navigate at your own pace.
 
-***Do star, fork and share the repo to show your support, it would help others too!***   <br>
- <br>
- Let me know your views or any changes or improvements or contribute to make better for others 
- 
- :heart: ***Thank you all for Forking this repository and contribute***  :heart:
+The studio accepts a JSON object or comma-separated numeric values. Theme and chapter progress are stored in local storage.
 
+## Learning content
 
+The studio combines the A2Z and pattern catalogs from `@raj-rathod/dsa-methods` with locally generated traces for topics that do not yet expose a complete visualizer. Original data-structure and algorithm explanations are available in each topic's **Original learning guide** panel, and the overview links to the related projects from the original site.
 
+Every topic has a detailed lesson at `/learn/:topic`, linked from its studio view. Lessons include a definition, mental model, walkthrough, sample input, applications, pitfalls, complexity, and any relevant original learning material.
+
+Custom inputs are validated by visualizer type before a trace runs. Defaults are selected for each package runner (for example, graph adjacency lists, string search text, DP inputs, and sorting arrays) rather than reusing a generic array. Arrays are capped at 32 values, matrices at 16 × 16, graph inputs are checked against their representation, and expensive search/backtracking inputs have size limits.
